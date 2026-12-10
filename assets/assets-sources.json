@@ -1,0 +1,37 @@
+[
+  {
+    "file": "trinity.jpg",
+    "url": "https://npgallery.nps.gov/GetAsset/c212b977-b0e2-4736-9759-8ed40caf0405/original.jpg",
+    "page": "https://npgallery.nps.gov/AssetDetail/c212b977-b0e2-4736-9759-8ed40caf0405",
+    "credit": "歷史照片：美國國家公園管理局／洛斯阿拉莫斯國家實驗室。官方來源標示為公有領域。",
+    "max_width": 2000,
+    "original_dimensions": {
+      "width": 2048,
+      "height": 1995
+    },
+    "output_dimensions": {
+      "width": 2000,
+      "height": 1948
+    },
+    "bytes": 419488
+  },
+  {
+    "file": "hiroshima.jpg",
+    "url": "https://www.hiroshimacvb.jp/download/photo/09aaa56e164afcdb895fd6f88ba826dd89f8d431.jpg",
+    "page": "https://www.hiroshimacvb.jp/en/download/photo/",
+    "terms_page": "https://www.hiroshimacvb.jp/download/photo/",
+    "credit": "照片提供：公益財團法人廣島觀光會議局（広島観光コンベンションビューロー）。",
+    "required_credit_original": "写真提供：公益財団法人広島観光コンベンションビューロー",
+    "usage_terms_summary": "官方提供下載；使用時須標注指定提供者。不允許違反公序良俗、損害主體形象、摳圖或合成；可為突出主要主體作必要最小裁切；不可收錄於以分發圖片為目的的素材集。",
+    "max_width": 1600,
+    "original_dimensions": {
+      "width": 3867,
+      "height": 2578
+    },
+    "output_dimensions": {
+      "width": 1600,
+      "height": 1067
+    },
+    "bytes": 442724
+  }
+]

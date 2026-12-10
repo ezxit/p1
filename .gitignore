@@ -1,0 +1,6 @@
+work/
+output/
+outputs/
+.playwright-cli/
+__pycache__/
+*.pyc
